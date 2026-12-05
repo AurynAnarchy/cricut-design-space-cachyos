@@ -1,0 +1,6 @@
+cd ~/cricut-serial-fix
+git init -b main
+git add .
+git commit -m "Fix Design Space Wine serial-case Continue loop"
+git remote add origin https://github.com/<your-username>/cricut-design-space-wine-serial-fix.git
+git push -u origin main
